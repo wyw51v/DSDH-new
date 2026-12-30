@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从机器学习到人文研究：关于真相、错误与知识生产的思考</title>
+<style>
+:root{--ink:#222c2b;--muted:#626d69;--green:#275d51;--paper:#fffefb;--line:#dce4df;--soft:#edf3ef;--gold:#f1e4b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:#f0f1ed;color:var(--ink);font:17px/1.95 system-ui,"Microsoft YaHei","PingFang SC",sans-serif}a{color:var(--green);text-underline-offset:3px}main{max-width:1100px;margin:36px auto;display:grid;grid-template-columns:235px minmax(0,1fr);gap:32px;padding:0 22px}.sidebar{align-self:start;position:sticky;top:28px;padding:18px 6px}.sidebar h2{font-size:13px;letter-spacing:2px;color:var(--muted);margin:0 0 15px}.sidebar a{display:block;text-decoration:none;color:var(--muted);font-size:14px;line-height:1.55;padding:8px 9px;border-left:2px solid var(--line)}.sidebar a:hover,.sidebar a:focus{color:var(--green);border-color:var(--green);background:var(--soft)}article{background:var(--paper);border:1px solid var(--line);padding:50px 56px;box-shadow:0 6px 28px #182b2110}header{border-top:5px solid var(--green);padding-top:25px;margin-bottom:30px}.kicker{font-size:13px;color:var(--green);letter-spacing:1.5px;font-weight:600}h1{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:36px;line-height:1.45;letter-spacing:-.6px;margin:15px 0}header p{color:var(--muted);margin:10px 0}.meta{font-size:13px;color:var(--muted);margin:22px 0 0}section{margin-top:40px}h2{font-size:24px;line-height:1.5;border-bottom:1px solid var(--line);padding-bottom:12px;margin:0 0 16px;color:var(--green)}h3{font-size:18px;line-height:1.6;margin:26px 0 8px}p{margin:10px 0 16px}ul,ol{padding-left:1.6em}li{margin:5px 0}blockquote{margin:19px 0;padding:14px 20px;background:var(--soft);border-left:4px solid var(--green);font-weight:500}blockquote p{margin:0}.personal{margin:18px 0;padding:22px 25px;background:#faf5e6;border:1px solid #eadfbf;border-left:4px solid #af8934}.personal .label,.label{display:block;color:#806323;font-size:13px;font-weight:700;letter-spacing:1px;margin-bottom:8px}.personal p:last-child{margin-bottom:0}.table-wrap{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.65}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}th{background:var(--soft);color:var(--green)}td:first-child{font-weight:600}.flow{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:18px 0;padding:16px;background:#f6f8f5;border:1px solid var(--line);font-size:14px}.step{background:white;border:1px solid #ccdcd0;border-radius:4px;padding:6px 10px}.arrow{color:var(--green);font-weight:bold}.highlight{background:linear-gradient(transparent 60%,var(--gold) 60%);font-weight:600}.note{font-size:14px;line-height:1.7;color:var(--muted);padding:13px 16px;border:1px solid var(--line);background:#f8f8f5}.end{border-top:2px solid var(--green);padding-top:20px;margin-top:35px;color:var(--muted);font-size:14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.stat{border:1px solid var(--line);padding:15px;text-align:center;background:#f9faf7}.stat b{display:block;font-size:27px;color:var(--green);line-height:1.25}.stat small{font-size:13px;color:var(--muted)}@media(max-width:800px){main{display:block;margin:0;padding:0}.sidebar{position:static;padding:22px;display:block}.sidebar a{display:inline-block;border-left:0;margin:3px;font-size:13px;padding:4px 7px;background:white}article{padding:30px 24px;border:none}h1{font-size:29px}h2{font-size:21px}}@media(max-width:400px){.stats{grid-template-columns:1fr}}@media print{body{background:white;font-size:11pt}main{display:block;margin:0;padding:0;max-width:none}.sidebar{display:none}article{padding:0;box-shadow:none;border:0}h1{font-size:24pt}h2{break-after:avoid}h3{break-after:avoid}blockquote,.personal,.stats,table,.flow{break-inside:avoid}a{color:inherit}section{margin-top:25px}}
+</style>
+</head>
+<body>
+<main>
+<nav class="sidebar" aria-label="笔记目录">
+<h2>笔记目录</h2>
+<a href="#questions">01 课堂三个问题</a>
+<a href="#essence">02 机器学习与人文研究</a>
+<a href="#truth">03 人、机器与历史真相</a>
+<a href="#blackbox">04 正确性与黑箱</a>
+<a href="#error">05 错误为何有意义</a>
+<a href="#ai">06 AI时代的试错</a>
+<a href="#argument">07 观点、证据与论证</a>
+<a href="#report">08 回到课堂与结题报告</a>
+<a href="#open">09 尚未解决的问题</a>
+</nav>
+<article>
+<header>
+<div class="kicker">数据科学与数字人文研究 · 第十章 机器学习</div>
+<h1>从机器学习到人文研究<br>关于真相、错误与知识生产的思考</h1>
+<p>由三个课堂思考题出发的课程讨论笔记</p>
+<div class="meta">吴亿玮　｜　讨论整理稿　｜　2026年12月</div>
+</header>
+<p>老师留下的三个问题，表面上分别涉及训练数据、模型评价指标和可解释性，进一步讨论却指向一个共同的问题：当我们使用机器学习进行人文研究时，究竟在追求什么样的知识，又凭什么相信自己所获得的知识？</p>
+<p>讨论由此延伸至人的判断是否比机器更接近真相、一个正确却难以理解的结果有何意义，以及错误在人类学习与科学探索中扮演的角色。以下笔记保留这些问题之间的联系，也保留尚有争议的地方。</p>
+<section id="questions">
+<h2>01　三个课堂思考题</h2>
+<h3>问题一：如果用机器学习给古诗“判作者”，训练数据偏向名家，结论会怎样偏？如何察觉？</h3>
+<p>如果训练集中李白、杜甫等名家的作品数量远多于其他诗人，模型可能更加充分地学习到名家的文本特征。在作者类别不均衡、风格相近或分类范围有限的情况下，它可能更倾向于把未知诗歌判为名家作品，使小众作者受到忽视。这样的倾向并非必然，还取决于抽样、损失函数、模型结构以及测试数据的分布。</p>
+<p>可以先统计每位作者的训练样本数量，再使用独立测试集比较各作者的精确率、召回率和混淆矩阵，观察哪些作者的作品经常被误判为名家作品。必要时还应使用尽可能均衡的测试样本，检查模型是否只在常见类别上表现良好，并通过诗歌版本、文献出处、年代与题材等因素分析具体错例。</p>
+<p>一个更容易被忽略的问题是：真正的作者可能根本不在模型所认识的作者名单中。若模型被迫在已有类别中选出一个答案，即使预测概率很高，也未必能够说明归属真实。因此，应考虑“未知作者”和拒绝判定的机制，并将模型结论作为考证线索。</p>
+<h3>问题二：为什么“准确率95%”仍可能是一个糟糕的模型？</h3>
+<p>例如，某高校档案馆希望利用模型从1000份档案中筛选出50份珍贵历史文献。一个模型把所有档案都判断为普通档案，仍然可以得到95%的准确率。</p>
+<div class="stats"><div class="stat"><b>95%</b><small>整体准确率</small></div><div class="stat"><b>0%</b><small>珍贵档案召回率</small></div><div class="stat"><b>50份</b><small>被遗漏的珍贵档案</small></div></div>
+<p>高准确率掩盖了模型在关键类别上的失败。评价指标必须与实际任务相联系：对于珍贵档案筛选，漏掉真正需要优先保护的材料，可能比误报一份普通档案更值得警惕。应同时关注分类别表现、宏平均F1值与错误代价；在没有任何正类预测的情况下，正类精确率无法按通常方式计算，不应将其误读为优秀表现。</p>
+<p>从研究角度看，模型错误的5%也可能比正确的95%更值得分析。它们可能揭示分类标准的局限、模型偏差，或者是值得进一步研究的异常现象。</p>
+<h3>问题三：可解释性对人文研究为何特别重要？不可解释的模型能进入结题报告吗？</h3>
+<p>人文研究关注事实、语境与意义。若模型判定一首诗属于某位作者，研究者还需要追问它依赖了哪些特征，这些特征是否与作者风格相关，是否受到诗歌版本、题材、时代或数据泄漏的影响，以及结论能否得到独立文献的支持。</p>
+<p>难以解释的模型可以进入结题报告，用于探索数据、发现关联、提出假设或辅助筛选。但其输出的证据地位应与可检验程度相符。预测表现优异，不足以单独确立一项历史解释。可借助特征归因、错误样本分析、对照试验及史料考证进一步审查模型；特征归因解释的是模型依靠什么特征作出预测，并不直接说明历史现象的形成原因。</p>
+</section>
+<section id="essence">
+<h2>02　机器学习与人文研究的本质</h2>
+<p>从方法论层面看，机器学习的核心是利用数据与既定学习目标获得能够完成任务的模型，并希望这些规律能够推广至未见过的数据。传统程序更多依赖人为制定规则，机器学习则可以从样本中学习预测所需的表示与规律。</p>
+<p>人文研究的核心则在于通过对人的历史、思想、文化、经验及其产物的考察，增进对人及其所处世界的理解。以杜甫诗歌为例，计算战争、离别、苦难等词语的分布，可以形成对文本的结构性认识；进一步联系时代背景、个人经历与艺术表达，才可能发展出具有文学或历史意义的解释。</p>
+<div class="table-wrap"><table><thead><tr><th>比较维度</th><th>机器学习</th><th>人文研究</th></tr></thead><tbody>
+<tr><td>核心目标</td><td>学习数据规律，完成任务</td><td>理解现象、阐释意义</td></tr>
+<tr><td>主要依据</td><td>样本、特征、统计关联</td><td>史料、语境、理论、论证</td></tr>
+<tr><td>对共性与差异的关注</td><td>可推广的模式与异常</td><td>共性、特殊性及其形成条件</td></tr>
+<tr><td>评价标准</td><td>有效性、泛化能力、鲁棒性等</td><td>证据可靠性、解释力、学术贡献</td></tr>
+</tbody></table></div>
+<p>这是一种研究目标上的比较。机器学习也可以发现异常，人文研究同样能够进行预测与规律概括。两者结合时，关键问题是技术表现能否转化为人文知识。一项很精致的模型分析，仍有可能只重复已有观点；复杂的方法不自动产生有价值的研究问题。</p>
+<blockquote>机器学习的有效性与人文研究的有效性是两个需要分别检验的层面。</blockquote>
+</section>
+<section id="truth">
+<h2>03　数据不能代表历史真相，人的判断就能吗？</h2>
+<p>讨论数据偏差时，容易在批评机器的同时默认人的判断更加可靠。然而，人和机器都无法无条件地抵达历史真相。过去发生的事情、留存至今的历史材料，以及研究者形成的历史认识，属于不同层面。</p>
+<div class="flow"><span class="step">过去的事实</span><span class="arrow">→</span><span class="step">记录与保存</span><span class="arrow">→</span><span class="step">留存的史料</span><span class="arrow">→</span><span class="step">人或机器的分析</span><span class="arrow">→</span><span class="step">形成历史认识</span></div>
+<p>从档案学角度看，档案的形成、鉴定、保存、整理、开放和数字化都会影响后世可以接触到的材料。哪些人有条件留下记录，哪些文献有机会被收录与保存，本身便与社会结构、文化地位、资源分布有关。今天的训练数据偏向名家，可能继承了历代文献编纂、文化传承与学术研究的关注偏向。</p>
+<p>人的判断会受到知识范围、个人经验、立场和学术传统的限制，机器的判断则受到样本分布、数据标注、算法与研究任务设置的影响。两类判断具有不同的优势和局限。例如，机器可能在分析大量文本时发现传统研究未曾注意的风格差异；人的语境理解和史料考证也可能揭示模型所依赖的虚假关联。</p>
+<p>因此，机器学习既可能创造偏差，也可能继承、放大偏差，还可能帮助人类发现既有偏见。模型呈现出的名家偏差本身，甚至可以成为研究文学史和知识生产过程的对象。</p>
+<h3>如何在承认局限的同时追求客观性？</h3>
+<p>承认认识的有限性，并不等于认为所有判断同样可信。我们可以通过多源证据、公开研究过程、比较不同解释、独立检验与不断修正，提高认识的可靠性。某项判断是否可信，需要看支撑它的证据与论证，而非判断者的身份或权威。</p>
+<blockquote>可解释性既是人文研究对机器学习的要求，也是人文研究对自身的要求。</blockquote>
+<p>一个学者凭长期经验给出判断，却无法说明理由，也会面临学术论证上的困难。人的默会知识与模型的黑箱机制不完全相同，但二者都需要解决如何把判断转化成可以检验、讨论与修正的知识这一问题。</p>
+</section>
+<section id="blackbox">
+<h2>04　一个正确却难以理解的结果，有多少研究价值？</h2>
+<p>讨论黑箱时，我想到一个数学领域的情景：假设AI生成了一份极其庞大的数学猜想证明，形式化系统能够检验其中的逻辑推导，但人类研究者很难通读证明，更难从中提炼其核心思想。这算不算另一种低可解释性的结果？</p>
+<div class="note">讨论来源：此前对话中提及AI与黎曼猜想的消息，但其真实性及具体页数未得到可靠核实。这里仅将其作为假设性思想实验，不据此宣称黎曼猜想已经得到证明。</div>
+<div class="table-wrap"><table><thead><tr><th>层面</th><th>对应的问题</th></tr></thead><tbody><tr><td>正确性</td><td>结论是否成立？</td></tr><tr><td>可验证性</td><td>能否用可靠方法检验推导？</td></tr><tr><td>可理解性</td><td>研究者能否理解关键思想，并将其迁移至其他问题？</td></tr></tbody></table></div>
+<p>一份可供形式化验证的证明，与没有公开推导过程的黑箱模型存在区别。如果证明正确、形式化命题忠实于原命题、验证环境可信，那么它具有确定数学事实的价值，即使人类暂时不能完整理解。但它也可能构成一种认知上的黑箱：过程可获得，研究者却难以把握其中的核心方法。</p>
+<p>科学研究的成果可以包括确立结论、发展方法、增进解释和生成新的问题。假设一名研究者经过十年探索未能解决目标问题，却创造了可用于多种问题的新方法；另一条路径借助AI迅速得出正确答案，但还没有产生可被理解的数学洞见。两者不能只按照“解决问题或没有解决问题”作简单排序。</p>
+<p><span class="highlight">证明一个问题与理解一个问题，在认识价值上并不完全等价。</span>正确的结果仍有其独立意义，而那些未能抵达最终答案的研究也可能产生深远的贡献。</p>
+</section>
+<section id="error">
+<h2>05　错误为什么有意义？从自己的学习经历出发</h2>
+<div class="personal"><span class="label">个人思考 · 碳基小模型的训练过程</span>
+<p>我之所以认为错误本身有意义，来源于自己的学习经历，也来源于曾经听过的一些故事。三个例子分别涉及反直觉、考试，以及我自己从低分到高分的过程。</p>
+</div>
+<h3>第一，“反直觉”是新知的起点</h3>
+<p>我曾听到一个归于杨振宁的说法：当在书本中看到某些反直觉的原理时，那里正是学习的起点、获得新知识的开始。错误就像一个 highlight，让人突然注意到那些值得思考的东西。（此处是个人记忆中的思想转述，未核实具体原话。）</p>
+<p>当新信息完全符合原有直觉时，我们很容易将其纳入已有知识，甚至不会特别留意。但如果新信息与原有预期相冲突，我们就需要追问：为什么我原本是这样想的？哪些前提存在问题？我应该如何改变自己的认识？</p>
+<p>这种认知冲突可能促使人调整已有的知识结构。不过，反直觉也不自动等于正确的新知，仍需检验信息和自己的原有判断。</p>
+<h3>第二，考试像在暗室里短暂地打开一盏灯</h3>
+<div class="personal"><span class="label">学习故事</span><p>学习就像在暗室里洗衣服，你不知道衣服有没有洗干净。考试就是在暗室里短暂地点起灯，让人看见衣服哪里还脏。不要畏惧考试，只要记住那些脏的地方，回去认真洗，就有机会把衣服洗干净。</p></div>
+<p>这个故事的意义在于，我们在灯亮之前甚至不知道自己在哪些地方存在知识缺口。考试通过反馈，使一部分“未知的未知”成为“已知的未知”。</p>
+<p>知识不仅包括我们对外部世界的认识，还包括我们对自身认知状态的认识。知道自己哪里不会、为什么不会，本身已经是一种学习成果。考试成绩的意义也不只在于评价学习者的当前水平，还在于指导下一步学习。当然，能否发现这些缺口也取决于考试的质量与反馈方式。</p>
+<h3>第三，只标记错题，不给正确的题目打勾</h3>
+<div class="personal"><span class="label">个人经历 · 原话</span><p>“我从低分到高分做的事情只有一件，就是弄懂错在哪里，把错的做对，自己批阅只标记错题，对的题不打对勾，因为只有错误对我来说是有意义的。本质就是这么简单的一件事，至今我也没忘记那些知识。”</p></div>
+<p>这实际上是一种对学习资源的重新分配。对于已经确认掌握的知识，没有必要反复寻找肯定；对于尚未掌握的知识，通过分析错因、修正理解与重新尝试，把投入集中到尚有增长空间的部分。</p>
+<div class="table-wrap"><table><thead><tr><th>碳基小模型：人的学习</th><th>典型监督学习：机器的训练</th></tr></thead><tbody>
+<tr><td>已有知识与经验</td><td>初始模型参数</td></tr><tr><td>尝试独立解题</td><td>根据输入生成预测</td></tr><tr><td>标记错误、分析错因</td><td>计算损失并获得更新信号</td></tr><tr><td>修正原有理解</td><td>更新模型参数</td></tr><tr><td>重新尝试，检验掌握程度</td><td>再次训练并评价泛化表现</td></tr>
+</tbody></table></div>
+<p>这是一种类比：两类学习都可能利用反馈进行调整，但人类的理解、记忆与反思不等同于参数优化。对于研究者来说，还需要进一步检验标准答案、问题设定以及评价标准本身。</p>
+<p>对于已经熟练掌握的内容，新增正确反馈的边际学习价值往往有限。一个暴露认知缺口的错误，可能比许多预期中的正确答案更值得分析。但也要警惕偶然答对、错误推理得出正确答案等情形。因此，正确结果在确认和巩固认知方面仍有意义。</p>
+<blockquote>错误的重要性在于它使认知缺口变得可见，并为进一步的学习提供方向。</blockquote>
+</section>
+<section id="ai">
+<h2>06　AI会不会替我们省略最有价值的学习环节？</h2>
+<p>错误在科学研究中也具有类似意义。实验结果不符合预期，可能揭示假设的局限；无法达到原定目标，可能促成新方法；意外的结果甚至可能引出原来没有设想的问题。对欧几里得第五公设的长期探索最终推动了非欧几何的发展，便是一个具有启发性的例子。</p>
+<p>研究过程中可以区分操作性错误、认识性错误和探索性失败。录入错误或程序漏洞通常需要尽早修正；当证据与预期发生冲突时，研究者则值得停下来分析原因；当探索没有实现原定目标时，也可以考察其间是否产生了其他成果。这样的区分有助于避免将所有错误都浪漫化。</p>
+<p>AI也可以进行大量搜索、失败、修正与尝试。问题在于，当它向人类输出结果时，失败路径是否得到保留，是否有价值的信息被丢弃，以及人类能否认识这些失败背后的含义。</p>
+<div class="flow"><span class="step">独立尝试</span><span class="arrow">→</span><span class="step">发现错误</span><span class="arrow">→</span><span class="step">反思原因</span><span class="arrow">→</span><span class="step">修正认知</span><span class="arrow">→</span><span class="step">获得理解</span></div>
+<p>在使用AI学习时，如果人直接获得正确答案，上述中间过程有可能被外包。我们可以充分利用AI的效率，但也需要辨别哪些认知活动值得自己完成。例如先尝试、再用AI提供反馈；追问为什么；检验替代解释；主动分析错误，而非停留在答案层面。</p>
+<p>这也解释了为什么一个未达到预期准确率的模型仍值得研究：理解它的错例，既可能改善技术，也可能帮助我们发现此前忽视的人文现象。</p>
+<blockquote>正确的结果往往回答已经提出的问题；错误与异常有时能够帮助我们发现尚未提出的问题。</blockquote>
+</section>
+<section id="argument">
+<h2>07　人文社会科学中没有标准答案，怎样判断错误？</h2>
+<div class="personal"><span class="label">个人观点 · 原话</span><p>“我个人认为人文社科的‘观点’我认为不存在正误，但‘证据’和‘论证过程’是存在正误之分的。”</p></div>
+<p>这一区分提出了一个重要认识：在解释同一人文现象时，观点的多元性与研究的严谨性可以同时存在。例如，两位学者研究同一场历史变革，一位强调经济因素，另一位强调思想文化因素。如果双方的证据可靠、论证具有合理性，那么他们可以形成不同但有价值的理解。</p>
+<p>不过，“观点不存在正误”还需要区分观点的性质。人文社科包含可检验的事实性判断与因果性判断，也包含具有开放性的解释和价值判断。</p>
+<div class="table-wrap"><table><thead><tr><th>观点类型</th><th>例子</th><th>如何评价</th></tr></thead><tbody>
+<tr><td>事实性判断</td><td>某份档案形成于某一年</td><td>核查史料，可能证实或证伪</td></tr>
+<tr><td>因果性判断</td><td>某制度导致某类社会变化</td><td>检验证据、因果机制与替代解释</td></tr>
+<tr><td>解释性判断</td><td>某文学现象体现何种社会心理</td><td>考察解释力、语境与反例，允许多种合理解释</td></tr>
+<tr><td>价值性判断</td><td>何种文化遗产值得优先保护</td><td>说明评价标准、价值前提与权衡</td></tr>
+</tbody></table></div>
+<p>证据同样可能面临不足、歧义或多种解释，因此对证据与论证的评价还包括可靠性程度、相关性和充分性。伪造史料、逻辑矛盾、把相关当作因果等问题可以明确指出；证据不足则意味着某一结论尚未获得充分支持，不必然等同于它已经被证明错误。</p>
+<blockquote>人文社会科学研究不必追求观点的唯一性，但必须追求证据的可靠性与论证的严谨性。</blockquote>
+<h3>机器学习的“错”，有时来自人类制定的标签</h3>
+<p>假设一个模型把诗歌分为积极、消极和中性三类，模型与人工标签出现分歧，这究竟代表模型预测失败，还是人类分类方式过度简化了诗歌？悲伤与旷达可能同时存在，一首诗也可能随着研究者选择的语境而形成不同解释。</p>
+<p>监督学习通常依赖设定好的目标和标签，人文研究则可以反思标签划分的依据及其局限。模型与标签的不一致不必直接解释为人或机器更正确，而可以成为检查研究设计的起点。</p>
+<h3>可解释性与学术对话</h3>
+<p>当两位研究者产生不同观点时，我们可以比较他们掌握的材料，检验论证过程，质疑共同的前提，并提出新的解释。如果只提供结论而不给出可审查的依据，这种交流便受到限制。</p>
+<p>黑箱模型进入人文研究时的问题也在这里：即使预测正确，若研究者不能说明发现的依据，其他人就难以有效地批判、复核、补充和继承这个结论。可解释性的深层价值，在于使知识能够进入持续的学术对话。</p>
+</section>
+<section id="report">
+<h2>08　回到数字人文的结题报告</h2>
+<p>经过讨论，可以从技术评价和学术评价两个层面理解模型的使用。在结题报告中，准确率等指标仍然重要，但不能取代对研究问题与学术价值的考察。</p>
+<ul><li><strong>数据：</strong>说明数据来源、纳入与排除标准、作者和类别分布及标注方式，反思材料的形成与保存偏差。</li><li><strong>模型：</strong>说明任务定义、训练及测试方式，报告与研究目的相关的评价指标，避免只展示总体准确率。</li><li><strong>错误：</strong>分析具有代表性的错例，区分模型错误、标签争议、数据质量问题和有待研究的异常现象。</li><li><strong>论证：</strong>把技术结果与独立史料、学科知识及具体语境联系起来，说明从证据到观点的推理过程，并明确不确定性。</li></ul>
+<p>机器学习对数字人文的意义可以体现在提高研究效率、发现传统方法不容易察觉的关联，也可以体现为帮助研究者重新审视已有的认知框架。</p>
+<p>因此，模型是否可用，需要结合其用途判断。用于辅助筛选和提出假设的模型，不一定需要完整解释所有内部机制；而当模型结果直接支撑具体历史归属或因果解释时，就需要更充分的证据和审查。</p>
+</section>
+<section id="open">
+<h2>09　尚未解决的问题</h2>
+<p>本次讨论可以继续追问：</p>
+<ol><li>如果AI能够提前预测哪些探索路径会失败，人类需要保留怎样的探索空间，才能避免错过意外发现？</li><li>在不存在标准答案的研究中，模型与人工判断发生分歧时，怎样辨别错误、歧义与具有启发性的不同解释？</li><li>一个形式化可验证但暂时无人理解的证明，如何进一步转化为可被人类继承和应用的知识？</li><li>当AI参与提出问题、寻找证据和生成结论时，人类研究者应当保留哪些认知活动与学术责任？</li></ol>
+<p>我仍然认为错误具有意义。学习时，错误帮助我们认识自己的无知；研究时，不符合预期的证据和对既有认识的批判，有可能推动知识的发展。正确答案的获得与理解能力的提高，应该共同成为评价知识生产的维度。</p>
+<blockquote>科学研究的价值不仅在于生产知识，还在于保留知识被质疑、被修正并继续发展的可能性。</blockquote>
+</section>
+<footer class="end"><p>课程来源：<a href="https://dsdh-ar.github.io/DSDH/%E6%95%99%E6%9D%90/ch10.html#s109">《数据科学与数字人文研究》第十章 机器学习 · 思考题</a></p><p>整理说明：以课堂思考题和多轮对话为基础，保留个人学习经历、讨论形成的观点及反思，同时区分假设性案例和已核实事实。本文是一份课程思辨笔记，非经过系统文献核验的学术论文。</p></footer>
+</article></main>
+</body></html>
