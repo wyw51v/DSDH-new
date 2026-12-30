@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1400" viewBox="0 0 2100 1400" role="img" aria-labelledby="title description">
+  <title id="title">AI × Science 十大前沿观察</title>
+  <desc id="description">以 AI 与科学交叉为中心，向左展开 AI for Science，向右展开 Science for AI 与 AIS 基础设施的左右对称思维导图。</desc>
+  <style>
+    text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #243246; }
+    .root { fill: #238f89; }
+    .root-text { fill: #fff; font-size: 25px; font-weight: 700; text-anchor: middle; }
+    .branch-text { font-size: 20px; font-weight: 700; text-anchor: middle; }
+    .topic-text { font-size: 15px; font-weight: 700; text-anchor: middle; }
+    .leaf-text { font-size: 14px; }
+    .left-line { fill: none; stroke: #dfc65d; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .science-line { fill: none; stroke: #eca957; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .infra-line { fill: none; stroke: #e77b58; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .left-branch { fill: #f0da79; }
+    .science-branch { fill: #f5bd75; }
+    .infra-branch { fill: #ed8a65; }
+    .left-topic { fill: #f7f0cf; }
+    .science-topic { fill: #f8e8c9; }
+    .infra-topic { fill: #fbe4df; }
+    .left-leaf { fill: #fbf8e9; }
+    .science-leaf { fill: #fcf4e7; }
+    .infra-leaf { fill: #fff0ed; }
+    .node { rx: 12; }
+    .leaf { rx: 9; }
+  </style>
+
+  <rect x="0" y="0" width="2100" height="1400" fill="#fff"/>
+
+  <!-- Symmetric top-level branches -->
+  <path class="left-line" d="M900 750 H870"/>
+  <path class="left-line" d="M650 750 H630 V202 M630 202 V1144"/>
+  <path class="left-line" d="M630 202 H610 M630 375 H610 M630 587 H610 M630 741 H610 M630 907 H610 M630 1144 H610"/>
+  <path class="left-line" d="M380 202 H365 V1238"/>
+  <path class="left-line" d="M365 155 H360 M365 202 H360 M365 249 H360 M365 305 H360 M365 352 H360 M365 399 H360 M365 446 H360 M365 540 H360 M365 587 H360 M365 634 H360 M365 717 H360 M365 764 H360 M365 860 H360 M365 907 H360 M365 954 H360 M365 1050 H360 M365 1097 H360 M365 1144 H360 M365 1191 H360 M365 1238 H360"/>
+
+  <path class="science-line" d="M1200 750 H1215 V280 H1230"/>
+  <path class="science-line" d="M1450 280 H1460 V404 M1460 165 V404"/>
+  <path class="science-line" d="M1460 165 H1470 M1460 404 H1470"/>
+  <path class="infra-line" d="M1215 750 V1000 H1230"/>
+  <path class="infra-line" d="M1450 1000 H1460 V1115 M1460 887 V1115"/>
+  <path class="infra-line" d="M1460 887 H1470 M1460 1115 H1470"/>
+  <path class="science-line" d="M1700 165 H1710 V498 M1710 165 V498"/>
+  <path class="science-line" d="M1710 120 H1720 M1710 167 H1720 M1710 214 H1720 M1710 310 H1720 M1710 357 H1720 M1710 404 H1720 M1710 451 H1720 M1710 498 H1720"/>
+  <path class="infra-line" d="M1700 887 H1710 V1164 M1710 887 V1164"/>
+  <path class="infra-line" d="M1710 820 H1720 M1710 867 H1720 M1710 914 H1720 M1710 961 H1720 M1710 1070 H1720 M1710 1117 H1720 M1710 1164 H1720"/>
+
+  <!-- Root -->
+  <rect class="node root" x="900" y="690" width="300" height="120" rx="18"/>
+  <text class="root-text" x="1050" y="738">
+    <tspan x="1050">AI × Science</tspan>
+    <tspan x="1050" dy="34">十大前沿观察</tspan>
+  </text>
+
+  <!-- AI for Science -->
+  <rect class="node left-branch" x="650" y="710" width="220" height="80" rx="14"/>
+  <text class="branch-text" x="760" y="749">AI for Science</text>
+
+  <rect class="node left-topic" x="380" y="180" width="230" height="44"/>
+  <text class="topic-text" x="495" y="208">基于 LLM 的科学假说</text>
+  <rect class="leaf left-leaf" x="20" y="135" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="161">跨学科知识的整合与创新</text>
+  <rect class="leaf left-leaf" x="20" y="182" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="208">基于 LLM 的科研流程重构</text>
+  <rect class="leaf left-leaf" x="20" y="229" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="255">革新人机协同科研模式</text>
+
+  <rect class="node left-topic" x="380" y="354" width="230" height="44"/>
+  <text class="topic-text" x="495" y="382">垂直领域科学大模型</text>
+  <rect class="leaf left-leaf" x="20" y="285" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="311">生命科学基础模型</text>
+  <rect class="leaf left-leaf" x="20" y="332" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="358">医学基础模型</text>
+  <rect class="leaf left-leaf" x="20" y="379" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="405">气象预测基础模型</text>
+  <rect class="leaf left-leaf" x="20" y="426" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="452">物质科学基础模型</text>
+
+  <rect class="node left-topic" x="380" y="565" width="230" height="44"/>
+  <text class="topic-text" x="495" y="593">融入先验知识的 AI 模型</text>
+  <rect class="leaf left-leaf" x="20" y="520" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="546">神经符号人工智能</text>
+  <rect class="leaf left-leaf" x="20" y="567" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="593">几何图神经网络</text>
+  <rect class="leaf left-leaf" x="20" y="614" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="640">物理启发的图神经网络</text>
+
+  <rect class="node left-topic" x="380" y="719" width="230" height="44"/>
+  <text class="topic-text" x="495" y="747">AI 科学家</text>
+  <rect class="leaf left-leaf" x="20" y="697" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="723">AI 科学家与自主科研智能体</text>
+  <rect class="leaf left-leaf" x="20" y="744" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="770">科学家助手</text>
+
+  <rect class="node left-topic" x="380" y="885" width="230" height="44"/>
+  <text class="topic-text" x="495" y="913">复杂世界的多智能体建模</text>
+  <rect class="leaf left-leaf" x="20" y="840" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="866">基于 LLM 的多智能体系统研究宏观经济学</text>
+  <rect class="leaf left-leaf" x="20" y="887" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="913">基于 LLM 的多智能体系统研究社会群体行为</text>
+  <rect class="leaf left-leaf" x="20" y="934" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="960">基于多智能体系统的未来城市治理</text>
+
+  <rect class="node left-topic" x="380" y="1122" width="230" height="44"/>
+  <text class="topic-text" x="495" y="1150">AI 仿真与系统模拟</text>
+  <rect class="leaf left-leaf" x="20" y="1030" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="1056">AI for PDE（人工智能求解偏微分方程）</text>
+  <rect class="leaf left-leaf" x="20" y="1077" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="1103">因果数字孪生</text>
+  <rect class="leaf left-leaf" x="20" y="1124" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="1150">AI 驱动的多尺度数字有机体建模</text>
+  <rect class="leaf left-leaf" x="20" y="1171" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="1197">生物—环境闭环智能仿真系统</text>
+  <rect class="leaf left-leaf" x="20" y="1218" width="340" height="40"/>
+  <text class="leaf-text" x="34" y="1244">具身生成式物理模拟引擎</text>
+
+  <!-- Science for AI -->
+  <rect class="node science-branch" x="1230" y="240" width="220" height="80" rx="14"/>
+  <text class="branch-text" x="1340" y="289">Science for AI</text>
+
+  <rect class="node science-topic" x="1470" y="143" width="230" height="44"/>
+  <text class="topic-text" x="1585" y="171">物理世界的第一性原理</text>
+  <rect class="leaf science-leaf" x="1720" y="100" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="126">自由能原理：智能的第一性原理</text>
+  <rect class="leaf science-leaf" x="1720" y="147" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="173">涨落流模型：物理启发的深度生成模型</text>
+  <rect class="leaf science-leaf" x="1720" y="194" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="220">范畴论：刻画大模型的能力边界</text>
+
+  <rect class="node science-topic" x="1470" y="382" width="230" height="44"/>
+  <text class="topic-text" x="1585" y="410">科学启发的 AI 新架构</text>
+  <rect class="leaf science-leaf" x="1720" y="290" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="316">Kolmogorov Arnold Networks（KAN）</text>
+  <rect class="leaf science-leaf" x="1720" y="337" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="363">胶囊神经网络</text>
+  <rect class="leaf science-leaf" x="1720" y="384" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="410">储备池计算</text>
+  <rect class="leaf science-leaf" x="1720" y="431" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="457">机械神经网络</text>
+  <rect class="leaf science-leaf" x="1720" y="478" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="504">傅里叶神经算子</text>
+
+  <!-- AIS infrastructure -->
+  <rect class="node infra-branch" x="1230" y="960" width="220" height="80" rx="14"/>
+  <text class="branch-text" x="1340" y="1009">AIS 基础设施</text>
+
+  <rect class="node infra-topic" x="1470" y="865" width="230" height="44"/>
+  <text class="topic-text" x="1585" y="893">合成数据和数据基础设施</text>
+  <rect class="leaf infra-leaf" x="1720" y="800" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="826">合成数据生成：从序列数据到复杂表征数据</text>
+  <rect class="leaf infra-leaf" x="1720" y="847" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="873">科学数据表示：从图神经网络到多模态数据表征</text>
+  <rect class="leaf infra-leaf" x="1720" y="894" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="920">模型自我改进：通过合成数据提升 AI 系统性能</text>
+  <rect class="leaf infra-leaf" x="1720" y="941" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="967">数据基础设施：人体蛋白质组计划</text>
+
+  <rect class="node infra-topic" x="1470" y="1093" width="230" height="44"/>
+  <text class="topic-text" x="1585" y="1121">新型超算架构</text>
+  <rect class="leaf infra-leaf" x="1720" y="1050" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="1076">类脑计算</text>
+  <rect class="leaf infra-leaf" x="1720" y="1097" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="1123">光学计算</text>
+  <rect class="leaf infra-leaf" x="1720" y="1144" width="360" height="40"/>
+  <text class="leaf-text" x="1734" y="1170">量子计算</text>
+</svg>
